@@ -12,7 +12,7 @@
 Ejecute el siguiente comando en la terminal para iniciar el dashboard:
 
 ```bash
-streamlit runpp.py
+streamlit run app.py
 ```
 
 Abra su navegador web e ingrese a la siguiente dirección:
